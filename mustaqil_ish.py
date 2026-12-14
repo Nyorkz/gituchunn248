@@ -1,0 +1,52 @@
+# lst = [5, 12, 7, 9]
+
+# eng_katta = lst[0]
+# for x in lst:
+#     if x > eng_katta:
+#         eng_katta = x
+
+# print(eng_katta)
+
+# lst = [4,2,7,1]
+
+# eng_kichik = lst[0]
+# for x in lst:
+#     if x < eng_kichik:
+#         eng_kichik = x
+
+# print(eng_kichik)
+
+
+# t = (4, 2, 7, 1)
+
+# yigindi = 0
+# for x in t:
+#     yigindi += x
+
+# print(yigindi) 
+
+# b = [4,2,5,4,3,2]
+# yigindi = 0
+# ortacha = len(b)
+# for x in b:
+#     yigindi += x
+
+# javob = yigindi / ortacha
+# print("Ortachasi ",javob)
+
+
+# t = (4,6,5,3,1,99,0)
+# eng_katta = 0
+# eng_kichik = 0
+# for i in t :
+#     if i > eng_katta:
+#         eng_katta = i
+#     elif i < eng_kichik:
+#         eng_kichik = i
+# print("Eng kattasi", eng_katta,"Eng kichigi ",eng_kichik)   
+
+
+# meva = ['olma','anor','nok']
+# print(sorted(meva))
+
+
