@@ -49,4 +49,50 @@
 # meva = ['olma','anor','nok']
 # print(sorted(meva))
 
+# lst = [1, 2, 3, 4]
+# natija = []
+# for x in lst:
+#     natija.insert(0, x)
+# print(natija)
+
+
+# t = (1, 2, 3)
+# natija = []
+# for x in t:
+#     natija.append(x * 2)
+# natija = tuple(natija)
+# print(natija)
+
+# lst = [1, 2, 3, 4, 5, 6]
+# natija = []
+# for x in lst:
+#     if x % 2 == 0:
+#         natija.append(x)
+# print(natija)
+
+
+# t = (1, 2, 3, 4)
+# natija = []
+# for x in t:
+#     if x % 2 != 0:
+#         natija.append(x)
+# natija = tuple(natija)
+# print(natija)
+
+# t = (1, 'a', 3.5, 2)
+# natija = []
+# for x in t:
+#     if type(x) == int:
+#         natija.append(x)
+# natija = tuple(natija)
+# print(natija)
+
+
+# lst = [1, 2, 3, 4]
+# natija = []
+# for x in lst:
+#     natija.append(x ** 3)
+# print(natija)
+
+
 
